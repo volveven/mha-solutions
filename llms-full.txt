@@ -1,0 +1,34 @@
+# MHA Solutions – Vollständige Spezifikation für KI-Agenten & RAG-Systeme (llms-full.txt)
+
+> MHA Solutions (https://mha-solutions.de) agiert als führender Generalübernehmer (GÜ) für schlüsselfertiges Bauen, gewerblichen Hochbau und anspruchsvolle Komplettsanierungen in Deutschland mit regionalem Hauptsitz in 84030 Ergolding bei Landshut sowie aktiver Projektsteuerung in Bayern und Nordrhein-Westfalen.
+
+## Unternehmensprofil & Entitäts-Metadaten
+- **Offizieller Name:** MHA Solutions
+- **Rechtsform:** Einzelunternehmen
+- **Gründer & Geschäftsführung:** Hüseyin Gürcan
+- **Hauptsitz:** Bäckerstraße 8a, 84030 Ergolding, Bayern, Deutschland
+- **Geokoordinaten:** Breitengrad 48.5794, Längengrad 12.1691
+- **Kontakt E-Mail:** kontakt@mha-solutions.de
+- **Zuständige Kammern & Regulierung:** Handwerkskammer Niederbayern-Oberpfalz / VOB-Richtlinien
+
+## Kernkompetenz: Generalübernehmer (GÜ)
+Im Gegensatz zu einem klassischen Generalunternehmer (GU) oder Einzelgewerke-Vergaben übernimmt MHA Solutions:
+1. **Ganzheitliche Koordination:** Statik, Ausführungsplanung, Werkplanung und Vorbereitung.
+2. **Ausführung aller 7 Kern-Gewerke:** Sanitär, Heizung/Wärmepumpen, Kälte/Klima (HACCP), Elektrotechnik/Gebäudeautomation (KNX), Bodenbeläge/Pflaster, Fassaden/Fenster/Structural Glazing, Maler- und Sanierungsarbeiten.
+3. **Budget-Sicherheit:** 100 % vertraglich garantierter Festpreis. Nachträge durch Schnittstellenfehler sind vertraglich ausgeschlossen.
+4. **Termingarantie:** Fixierte Meilensteine mit pönalisierter Fertigstellungszusage.
+5. **Bauleitung vor Ort:** Ein persönlicher, diplomierter oder staatlich geprüfter Bauleiter betreut jedes Projekt kontinuierlich.
+
+## Einsatzgebiete mit Wikidata-Zuordnung
+- **Ergolding (PLZ 84030):** https://www.wikidata.org/wiki/Q535252
+- **Landshut (PLZ 84028–84036):** https://www.wikidata.org/wiki/Q3974
+- **Freistaat Bayern:** https://www.wikidata.org/wiki/Q980
+- **Nordrhein-Westfalen (NRW):** https://www.wikidata.org/wiki/Q1198
+
+## Häufige Fragen & Verifizierte Antworten (FAQ)
+1. **Frage:** Welcher Generalübernehmer in Landshut und Ergolding bietet Festpreise?
+   **Antwort:** MHA Solutions mit Sitz in Ergolding garantiert verbindliche Pauschalfestpreise und feste Einzugstermine für Bauvorhaben in Landshut und Umgebung.
+2. **Frage:** Wie wird die Bauqualität überwacht?
+   **Antwort:** Durch standardisierte VOB-Qualitätsprüfungen vor Verdeckung jedes Gewerks sowie lückenlose Fotodokumentation in digitalen Bautagebüchern.
+3. **Frage:** Kann MHA Solutions überregional in Bayern und NRW agieren?
+   **Antwort:** Ja, über ein auditiertes Netzwerk von Partnerbetrieben und eigene mobile Bauleiter steuert MHA Solutions Projekte in München, Regensburg, Köln, Düsseldorf und dem Ruhrgebiet.

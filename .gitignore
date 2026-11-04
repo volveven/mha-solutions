@@ -1,0 +1,26 @@
+# Credentials & Private Access Data
+*passwort*
+*password*
+*zugang*
+*credentials*
+*.env
+*.env.*
+passwoerter.txt
+GMAIL_SMTP_ZUGANGSDATEN.txt
+
+# Backup files & scratch
+mha-solutions_5.html
+*.bak
+*.tmp
+temp_test_*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
