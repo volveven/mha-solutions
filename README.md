@@ -55,4 +55,4 @@ node indexnow-push.js
 - **Inhaber:** Hüseyin Gürcan
 - **Adresse:** Bäckerstraße 8a, 84030 Ergolding (Landkreis Landshut, Bayern)
 - **Web:** [https://mha-solutions.de](https://mha-solutions.de)
-- **E-Mail:** [kontakt@mha-solutions.de](mailto:kontakt@mha-solutions.de)
+- **E-Mail:** [huseyin.gurcan@outlook.de](mailto:huseyin.gurcan@outlook.de)
